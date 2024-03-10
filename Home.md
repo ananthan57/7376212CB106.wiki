@@ -14,6 +14,7 @@ STEP 4 : Install postman and create a account in postman
 
 ![image](https://github.com/ananthan57/7376212CB106/assets/103254249/38ea6a21-1350-4852-9981-0f4041f5c0b8)
  
-STEP 5 : Install Docker Desktop and create a account by personal gmail
+STEP 5 : Install Docker Desktop and create a account by personal Gmail
+STEP 6 : Create a first
 
 STEP 6 : 

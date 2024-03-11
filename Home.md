@@ -129,7 +129,50 @@ postman.
 
        1. In that above image tell us to get the details from localhost with a help of "GET" Method.
 
-STEP 11 : 
+STEP 11 :  Next we want do push them into Docker Hub
+
+            1. First, We want to install a docker desktop and run them.
+
+            2. Create a Dockerfile in http-server directory and run the below code
+
+            docker build -t 7376212cb106 .
+
+            docker images
+
+            docker run -p 8080:8080 -t 7376212cb106
+
+![ss](https://github.com/ananthan57/7376212CB106/assets/103254249/6dd2cfb3-174e-4612-85db-6ded4f985795)
+
+
+         3. Next we want to create new Dockerfile and run below commands
+
+              docker build -t 7376212cb106-multistage .
+
+               docker images
+
+               docker run -p 8080:8080 -t 7376212cb106-multistage
+ 
+                   * In that second file running completed the size of the image was reduced(it was 25 Mb)
+
+         4. After we can login and push them into Docker hub by following commands,
+
+                docker login
+
+                docker tag 7376212cb106 ananthan246/golang
+
+                docker push ananthan246/golang 
+
+              * After run above commands,
+
+                   
+![Screenshot 2024-03-11 092125](https://github.com/ananthan57/7376212CB106/assets/103254249/49202bdd-c026-4aa1-8ed3-0b7ef8177a4a)
+
+![Screenshot 2024-03-11 093336](https://github.com/ananthan57/7376212CB106/assets/103254249/455bd790-cca1-48eb-9320-adfbd6ef8563)
+
+
+                
+
+
 
 
 
